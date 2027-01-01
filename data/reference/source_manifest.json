@@ -1,0 +1,72 @@
+{
+  "source": "Public Health Scotland, Diagnostic Waiting Times, NHS Scotland Open Data",
+  "source_page": "https://www.opendata.nhs.scot/dataset/diagnostic-waiting-times",
+  "downloaded": "2027-01-01",
+  "release_published": "2026-12-08",
+  "licence": "Open Government Licence v3.0",
+  "files": [
+    {
+      "name": "board",
+      "file": "board.csv",
+      "title": "Waiting Times by Health Board",
+      "url": "https://www.opendata.nhs.scot/dataset/3d1f49b2-f770-492f-82c9-ebefdc56ece4/resource/10dfe6f3-32de-4039-84c2-7e7794a06b31/download/diagnostics_by_board_october_2026.csv",
+      "sha256": "63215dfc086aedda934bebab28041c4409c4b85933e3b0bfae03f85637b87938",
+      "bytes": 15084571,
+      "rows": 226510
+    },
+    {
+      "name": "scotland",
+      "file": "scotland.csv",
+      "title": "Waiting Times at Scotland Level",
+      "url": "https://www.opendata.nhs.scot/dataset/3d1f49b2-f770-492f-82c9-ebefdc56ece4/resource/df75544f-4ba1-488d-97c7-30ab6258270d/download/diagnostics_scotland_october_2026.csv",
+      "sha256": "e6dd9a4eadebf97a91c0c62d5d2132e5f2f5de0c5cbdd2203bd04990798ab03c",
+      "bytes": 1031411,
+      "rows": 15110
+    },
+    {
+      "name": "activity_scotland",
+      "file": "activity_scotland.csv",
+      "title": "Activity at Scotland Level",
+      "url": "https://www.opendata.nhs.scot/dataset/3d1f49b2-f770-492f-82c9-ebefdc56ece4/resource/fcb9f1e6-ccf3-47eb-a893-30b2637cf0a5/download/diagnostics_activity_scotland_october_2026.csv",
+      "sha256": "1506b90400accaf7c37fb518df12ae569fd594824e22543c4e7c962e546a0c56",
+      "bytes": 81654,
+      "rows": 1240
+    },
+    {
+      "name": "activity_board",
+      "file": "activity_board.csv",
+      "title": "Activity by Health Board",
+      "url": "https://www.opendata.nhs.scot/dataset/3d1f49b2-f770-492f-82c9-ebefdc56ece4/resource/ec46205b-9bc4-4036-a9e7-bd375fe03d9c/download/diagnostics_activity_by_board_october_2026.csv",
+      "sha256": "37a71cda2f8342f2b88af31f3fd47d16782bb48c45f279b9a3109e529512faea",
+      "bytes": 1201002,
+      "rows": 18600
+    },
+    {
+      "name": "health_boards",
+      "file": "health_boards.csv",
+      "title": "Health board geography codes and labels",
+      "url": "https://www.opendata.nhs.scot/dataset/9f942fdb-e59e-44f5-b534-d6e17229cc7b/resource/652ff726-e676-4a20-abda-435b98dd7bdc/download/hb14_hb19.csv",
+      "sha256": "da823e0c3a2c04ca7582f9d2ab6f64ee246ca1656d45295f5aab8d8423112306",
+      "bytes": 911,
+      "rows": 18
+    },
+    {
+      "name": "special_boards",
+      "file": "special_boards.csv",
+      "title": "Special health boards and national facilities",
+      "url": "https://www.opendata.nhs.scot/dataset/65402d20-f0f1-4cee-a4f9-a960ca560444/resource/0450a5a2-f600-4569-a9ae-5d6317141899/download/special-health-boards_19022021.csv",
+      "sha256": "33f1f91f0de1607cac69f22dac2aec9145828e4ab824509a9d20074474233cf6",
+      "bytes": 435,
+      "rows": 9
+    },
+    {
+      "name": "qualifiers",
+      "file": "qualifiers.csv",
+      "title": "Statistical qualifier lookup",
+      "url": "https://www.opendata.nhs.scot/dataset/2b6f00ec-fee3-4828-9303-89f31b436d2a/resource/b80f9af0-b115-4245-b591-fb22775226c4/download/statisticalqualifiers24052019.csv",
+      "sha256": "2007fe0126c98114ff7ec6da1c220122b8103d5c2e8579482ba40c360d1851b5",
+      "bytes": 3805,
+      "rows": 18
+    }
+  ]
+}

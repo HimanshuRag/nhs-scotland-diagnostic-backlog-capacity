@@ -1,0 +1,9 @@
+test,test_group,test_order
+Colonoscopy,Endoscopy,1
+Cystoscopy,Endoscopy,2
+Lower Endoscopy,Endoscopy,3
+Upper Endoscopy,Endoscopy,4
+Barium Studies,Imaging,5
+CT,Imaging,6
+MRI,Imaging,7
+Ultrasound,Imaging,8

@@ -1,0 +1,15 @@
+check_name,failing_rows,base_rows,severity
+duplicate waiting-list keys,0.0,241620,fail
+duplicate activity keys,0.0,19840,fail
+unknown geography,0.0,261460,fail
+unknown diagnostic test,0.0,261460,fail
+unknown waiting-time band,0.0,241620,fail
+unknown activity band,0.0,19840,fail
+negative or fractional counts,0.0,261460,fail
+dates not at month end,0.0,261460,fail
+unexplained missing waiting-list values,0.0,241620,fail
+waiting-list distribution values flagged unavailable,280.0,241620,warn
+unpublished activity duration values,5760.0,19840,info
+waiting-list rows flagged as a series break,1343.0,241620,warn
+reconciliation mismatches,0.0,12070,fail
+activity services without a matching waiting-list service,0.0,3720,fail

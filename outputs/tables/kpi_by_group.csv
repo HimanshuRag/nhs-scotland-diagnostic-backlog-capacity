@@ -1,0 +1,3 @@
+test_group,total_waiting,over_6_weeks,over_1_year,total_prev_year,over_6_weeks_prev_year,completed_12m,over_6_weeks_pct,over_6_weeks_prev_year_pct
+Endoscopy,24062,10877,615,30210,17146,139008,45.20405618818053,56.756041046011255
+Imaging,86974,22351,0,109864,47169,834233,25.698484604594476,42.93399111628923

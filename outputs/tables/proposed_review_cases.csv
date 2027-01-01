@@ -1,0 +1,30 @@
+backlog_rank,geo,board_name,test_group,test,total_waiting,over_6_weeks,over_6_weeks_pct,over_13_weeks,over_1_year,near_breach,proposed_status,review_tranche,rising_months_last_3,long_wait_validation,stable_extra_per_month_6m,pressure_extra_per_month_6m,benchmark_board,benchmark_over_6_weeks_pct
+1,S08000031,NHS Greater Glasgow and Clyde,Imaging,Ultrasound,12464,5918,47.480744544287546,471,0,1787,Amber,1 - First review tranche,2,False,987,1298,NHS Lothian,4.455318053051764
+2,S08000032,NHS Lanarkshire,Imaging,Ultrasound,6905,3688,53.41057204923968,1539,0,775,Red,1 - First review tranche,3,False,615,764,NHS Lothian,4.455318053051764
+3,S08000030,NHS Tayside,Imaging,Ultrasound,5632,2591,46.00497159090909,264,0,919,Amber,1 - First review tranche,2,False,432,658,NHS Lothian,4.455318053051764
+4,S08000020,NHS Grampian,Imaging,Ultrasound,4315,1659,38.447276940903826,254,0,687,Amber,1 - First review tranche,2,False,277,576,NHS Lothian,4.455318053051764
+5,S08000031,NHS Greater Glasgow and Clyde,Imaging,MRI,7339,1561,21.269927783076714,569,0,1190,Green,1 - First review tranche,1,False,261,261,NHS Borders,0.2717391304347826
+6,S08000030,NHS Tayside,Endoscopy,Upper Endoscopy,1830,1426,77.92349726775956,1182,203,98,Red,1 - First review tranche,0,True,238,238,NHS Fife,1.3605442176870748
+7,S08000032,NHS Lanarkshire,Endoscopy,Upper Endoscopy,2215,1184,53.45372460496614,508,0,235,Red,2 - Second review tranche,2,False,198,209,NHS Fife,1.3605442176870748
+8,S08000031,NHS Greater Glasgow and Clyde,Endoscopy,Cystoscopy,1774,1086,61.21758737316798,861,245,112,Red,2 - Second review tranche,0,True,181,181,NHS Lothian,3.9473684210526314
+9,S08000031,NHS Greater Glasgow and Clyde,Endoscopy,Upper Endoscopy,2256,991,43.927304964539005,331,31,274,Amber,2 - Second review tranche,2,True,166,166,NHS Fife,1.3605442176870748
+11,S08000015,NHS Ayrshire and Arran,Endoscopy,Upper Endoscopy,1295,790,61.003861003861005,413,0,132,Red,2 - Second review tranche,1,False,132,132,NHS Fife,1.3605442176870748
+13,S08000024,NHS Lothian,Endoscopy,Colonoscopy,1340,733,54.701492537313435,524,17,132,Red,2 - Second review tranche,1,True,123,123,NHS Fife,0.7936507936507936
+14,S08000024,NHS Lothian,Endoscopy,Upper Endoscopy,1637,656,40.07330482590104,423,7,169,Amber,2 - Second review tranche,1,True,110,110,NHS Fife,1.3605442176870748
+16,S08000020,NHS Grampian,Endoscopy,Cystoscopy,667,446,66.86656671664169,234,13,55,Red,2 - Second review tranche,1,True,75,75,NHS Lothian,3.9473684210526314
+17,S08000020,NHS Grampian,Imaging,MRI,2176,391,17.96875,57,0,398,Green,2 - Second review tranche,3,False,66,131,NHS Borders,0.2717391304347826
+19,S08000031,NHS Greater Glasgow and Clyde,Endoscopy,Colonoscopy,1627,340,20.897357098955133,45,2,162,Green,2 - Second review tranche,2,True,57,81,NHS Fife,0.7936507936507936
+20,S08000030,NHS Tayside,Endoscopy,Colonoscopy,858,336,39.16083916083916,79,1,112,Amber,2 - Second review tranche,2,True,56,63,NHS Fife,0.7936507936507936
+21,S08000015,NHS Ayrshire and Arran,Endoscopy,Colonoscopy,662,318,48.036253776435046,151,1,75,Amber,2 - Second review tranche,0,True,53,53,NHS Fife,0.7936507936507936
+23,S08000015,NHS Ayrshire and Arran,Endoscopy,Lower Endoscopy,365,289,79.17808219178082,186,0,24,Red,3 - Remaining overdue services,1,False,49,49,NHS Highland,22.123893805309734
+25,S08000020,NHS Grampian,Endoscopy,Upper Endoscopy,610,285,46.721311475409834,144,16,84,Amber,3 - Remaining overdue services,1,True,48,48,NHS Fife,1.3605442176870748
+28,S08000029,NHS Fife,Imaging,Ultrasound,2484,250,10.064412238325282,0,0,547,Green,3 - Remaining overdue services,3,False,42,124,NHS Lothian,4.455318053051764
+34,S08000030,NHS Tayside,Endoscopy,Lower Endoscopy,301,185,61.461794019933556,104,4,37,Red,3 - Remaining overdue services,0,True,31,31,NHS Highland,22.123893805309734
+35,S08000024,NHS Lothian,Endoscopy,Lower Endoscopy,284,184,64.78873239436619,125,7,20,Red,3 - Remaining overdue services,0,True,31,31,NHS Highland,22.123893805309734
+39,S08000020,NHS Grampian,Endoscopy,Colonoscopy,536,147,27.425373134328357,69,8,102,Amber,3 - Remaining overdue services,0,True,25,25,NHS Fife,0.7936507936507936
+41,S08000020,NHS Grampian,Endoscopy,Lower Endoscopy,224,140,62.5,92,6,33,Red,3 - Remaining overdue services,1,True,24,24,NHS Highland,22.123893805309734
+43,S08000028,NHS Western Isles,Imaging,MRI,230,121,52.608695652173914,44,0,21,Red,3 - Remaining overdue services,2,False,21,35,NHS Borders,0.2717391304347826
+46,S08000016,NHS Borders,Endoscopy,Cystoscopy,148,110,74.32432432432432,93,54,4,Red,3 - Remaining overdue services,2,True,19,21,NHS Lothian,3.9473684210526314
+53,S08000026,NHS Shetland,Imaging,Ultrasound,150,81,54.0,0,0,8,Red,3 - Remaining overdue services,2,False,14,25,NHS Lothian,4.455318053051764
+56,S08000022,NHS Highland,Endoscopy,Colonoscopy,248,67,27.016129032258064,16,0,47,Amber,3 - Remaining overdue services,3,False,12,13,NHS Fife,0.7936507936507936
+57,S08000029,NHS Fife,Imaging,CT,764,60,7.853403141361256,0,0,43,Green,3 - Remaining overdue services,3,False,10,29,NHS Borders,1.243781094527363

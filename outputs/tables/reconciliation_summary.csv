@@ -1,0 +1,8 @@
+check_name,compared_rows,matched_rows,mismatched_rows,unavailable_rows
+activity: boards vs Scotland,310,310,0,0
+activity: duration bands vs total,3040,3040,0,0
+activity: tests vs published groups,992,992,0,0
+ongoing age: boards vs Scotland,920,910,0,10
+ongoing age: tests vs published groups,2944,2940,0,4
+ongoing: boards vs Scotland,920,920,0,0
+ongoing: tests vs published groups,2944,2944,0,0
